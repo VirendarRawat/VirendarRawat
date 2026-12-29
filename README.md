@@ -174,7 +174,7 @@ Exploring Post-Quantum Cryptography, lattice-based schemes and side-channel secu
 <!-- ![](https://streak-stats.demolab.com/?user=VirendarRawat&theme=radical&hide_border=false)<br/> -->
 <!--# 📊 GitHub Stats-->
 ## <img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="40px"> Github Stats
-<!-- <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=theabbie&theme=github_dark" alt="TheAbbie's github stats" />
+ <!-- <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=theabbie&theme=github_dark" alt="TheAbbie's github stats" />
 <img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=theabbie&theme=github_dark" alt="TheAbbie's top languages" /> -->
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=VirendarRawat&theme=radical&hide_border=true&background=0d1117&timezone=Asia/Kolkata&cache_bust=20261228" alt="GitHub Streak Stats" />
@@ -272,3 +272,4 @@ Exploring **Post-Quantum Cryptography**, lattice-based schemes and implementatio
   <a href="https://www.linkedin.com/in/virendar-rawat/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=VirendarRawat&label=PROFILE%20VIEWS&color=dc2626&style=for-the-badge" alt="Profile Views" />
 </p>
+.
